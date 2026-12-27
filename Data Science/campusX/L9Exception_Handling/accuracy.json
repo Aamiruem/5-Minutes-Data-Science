@@ -1,0 +1,6 @@
+{
+    "Random Forest": 0.95,
+    "Decision Tree": 0.99,
+    "Logistic Regression": 0.91,
+    "SVM": 0.93
+}
